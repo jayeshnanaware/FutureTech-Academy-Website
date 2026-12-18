@@ -1,0 +1,826 @@
+/* Universal Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fc;
+    color: #333;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: #142850;
+}
+
+/* Logo and Academy Name */
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+}
+
+.nav-logo img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.nav-logo h2 {
+    font-size: 22px;
+}
+
+/* Navigation Links */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* Navigation Hover */
+.nav-links a:hover {
+    color: #38bdf8;
+}
+
+/* Login Button */
+.login-button {
+    background-color: #38bdf8;
+    color: #142850;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.login-button:hover {
+    background-color: white;
+}
+
+
+/* Hero Section */
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 50px;
+    gap: 40px;
+    background-color: #eaf3ff;
+    min-height: 450px;
+}
+
+/* Hero Content */
+.hero-content {
+    max-width: 550px;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    color: #142850;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+    color: #555;
+}
+
+/* Hero Buttons */
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.hero-buttons a {
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Explore Courses Button */
+.explore-button {
+    background-color: #142850;
+    color: white;
+}
+
+.explore-button:hover {
+    background-color: #27496d;
+}
+
+/* Join Now Button */
+.join-button {
+    background-color: #38bdf8;
+    color: #142850;
+}
+
+.join-button:hover {
+    background-color: #0ea5e9;
+    color: white;
+}
+
+/* Hero Image */
+.hero-image img {
+    width: 400px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Why Choose Us and Courses */
+.why-choose-section,
+.courses-section {
+    background-color: white;
+    margin: 35px auto;
+    padding: 30px;
+    max-width: 800px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Section Headings */
+.why-choose-section h2,
+.courses-section h2 {
+    color: #142850;
+    margin-bottom: 20px;
+}
+
+/* Lists */
+ol {
+    padding-left: 25px;
+}
+
+li {
+    padding: 8px;
+    font-size: 17px;
+}
+
+/* Footer */
+footer {
+    background-color: #142850;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero-image img {
+        width: 300px;
+    }
+}
+
+/* About Us Section */
+.about-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 60px 50px;
+    background-color: #eaf3ff;
+}
+
+/* About Content */
+.about-content {
+    flex: 1;
+}
+
+.about-content h1 {
+    font-size: 35px;
+    color: #142850;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+/* About Image */
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 700px;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+
+/* Mission and Vision Section */
+.mission-vision {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px;
+    background-color: white;
+}
+
+.mission-box,
+.vision-box {
+    flex: 1;
+    padding: 30px;
+    background-color: #eaf3ff;
+    border-left: 5px solid #142850;
+    border-radius: 8px;
+}
+
+.mission-box h2,
+.vision-box h2 {
+    color: #142850;
+    margin-bottom: 15px;
+}
+
+.mission-box p,
+.vision-box p {
+    color: #555;
+    line-height: 1.7;
+}
+
+
+/* Features Section */
+.features-section {
+    padding: 50px;
+    text-align: center;
+    background-color: #f4f7fc;
+}
+
+.features-section h2 {
+    font-size: 30px;
+    color: #142850;
+    margin-bottom: 15px;
+}
+
+.features-description {
+    color: #555;
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+
+
+/* Features Container */
+.features-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+
+/* Feature Cards */
+.feature-card {
+    flex: 1 1 220px;
+    max-width: 270px;
+    padding: 30px 20px;
+    background-color: white;
+    border-radius: 10px;
+    border: 1px solid #dbe5f0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.feature-card h3 {
+    color: #142850;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* Feature Card Hover Effect */
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    border-color: #38bdf8;
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    .about-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 35px 20px;
+    }
+
+    .about-image img {
+        height: auto;
+    }
+
+    .mission-vision {
+        flex-direction: column;
+        padding: 30px 20px;
+    }
+
+    .features-section {
+        padding: 35px 20px;
+    }
+
+    .features-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .feature-card {
+        width: 100%;
+        max-width: 400px;
+    }
+}
+
+/* Popular Courses Section */
+.popular-courses {
+    padding: 50px;
+    background-color: #f4f7fc;
+    text-align: center;
+}
+
+/* Main Heading */
+.popular-courses h1 {
+    font-size: 35px;
+    color: #142850;
+    margin-bottom: 15px;
+}
+
+/* Courses Introduction */
+.courses-intro {
+    font-size: 17px;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+
+/* Courses Grid Layout */
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+/* Individual Course Card */
+.course-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: left;
+    border: 1px solid #dbe5f0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+
+/* Course Card Hover Effect */
+.course-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Course Images */
+.course-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* Course Content */
+.course-content {
+    padding: 22px;
+}
+
+
+/* Course Title */
+.course-content h2 {
+    font-size: 21px;
+    color: #142850;
+    margin-bottom: 12px;
+}
+
+
+/* Course Description */
+.course-content p {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+
+/* Course Details */
+.course-details {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 12px;
+    background-color: #eaf3ff;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #27496d;
+}
+
+
+/* Course Fee */
+.course-fee {
+    color: #142850;
+    font-size: 19px;
+    margin: 18px 0;
+}
+
+
+/* Enroll Button */
+.enroll-button {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background-color: #142850;
+    color: white;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+
+/* Enroll Button Hover */
+.enroll-button:hover {
+    background-color: #38bdf8;
+    color: #142850;
+}
+
+
+/* Responsive Design */
+@media (max-width: 900px) {
+
+    .courses-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .popular-courses {
+        padding: 30px 15px;
+    }
+
+    .popular-courses h1 {
+        font-size: 27px;
+    }
+
+    .courses-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+/* Contact Hero Section */
+.contact-hero {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #eaf3ff;
+}
+
+.contact-hero h1 {
+    font-size: 36px;
+    color: #142850;
+    margin-bottom: 15px;
+}
+
+.contact-hero p {
+    color: #555;
+    font-size: 17px;
+}
+
+
+/* Contact Section */
+.contact-section {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 50px;
+    background-color: #f4f7fc;
+}
+
+
+/* Contact Information */
+.contact-info,
+.contact-form-container {
+    flex: 1;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.contact-info h2,
+.contact-form-container h2 {
+    color: #142850;
+    margin-bottom: 20px;
+}
+
+.contact-item {
+    margin-top: 25px;
+}
+
+.contact-item h3 {
+    color: #27496d;
+    margin-bottom: 8px;
+}
+
+.contact-item p {
+    color: #555;
+}
+
+.contact-item a {
+    color: #27496d;
+    text-decoration: none;
+}
+
+
+/* Contact Form */
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #38bdf8;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+
+/* Submit Button */
+.contact-submit-button {
+    width: 100%;
+    padding: 13px;
+    background-color: #142850;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-submit-button:hover {
+    background-color: #38bdf8;
+    color: #142850;
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    .contact-section {
+        flex-direction: column;
+        padding: 25px 15px;
+    }
+
+    .contact-hero h1 {
+        font-size: 28px;
+    }
+
+}
+/* Login and Registration Background */
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+    background-color: #eaf3ff;
+}
+
+/* Authentication Box */
+.auth-box {
+    width: 100%;
+    max-width: 450px;
+    padding: 35px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Academy Logo */
+.auth-logo {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.auth-logo img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.auth-logo h2 {
+    color: #142850;
+    font-size: 22px;
+}
+
+/* Headings */
+.auth-box h1 {
+    text-align: center;
+    color: #142850;
+    margin-bottom: 10px;
+}
+
+.auth-description {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+/* Form Groups */
+.auth-form-group {
+    margin-bottom: 18px;
+}
+
+.auth-form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+.auth-form-group input,
+.auth-form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.auth-form-group input:focus,
+.auth-form-group select:focus {
+    outline: none;
+    border-color: #38bdf8;
+}
+
+/* Remember Me and Forgot Password */
+.auth-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.auth-options a {
+    color: #27496d;
+    text-decoration: none;
+}
+
+.auth-options input {
+    accent-color: #142850;
+}
+
+/* Authentication Button */
+.auth-button {
+    width: 100%;
+    padding: 13px;
+    background-color: #142850;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.auth-button:hover {
+    background-color: #38bdf8;
+    color: #142850;
+}
+
+/* Login and Register Links */
+.auth-switch {
+    text-align: center;
+    margin-top: 22px;
+    color: #555;
+    font-size: 14px;
+}
+
+.auth-switch a {
+    color: #142850;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.auth-switch a:hover,
+.back-home:hover {
+    color: #38bdf8;
+}
+
+/* Back to Home */
+.back-home {
+    display: block;
+    text-align: center;
+    margin-top: 18px;
+    color: #27496d;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+
+    .auth-box {
+        padding: 25px 20px;
+    }
+
+    .auth-box h1 {
+        font-size: 25px;
+    }
+
+}
